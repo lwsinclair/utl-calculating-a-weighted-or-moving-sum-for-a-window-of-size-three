@@ -1,0 +1,10 @@
+                                             Weighted Moving Sum (window=3)                                             
+
+  Obs  VAL  WGT  VALXWGT  WEIGHTED_SERIES
+    1    1  0.1      0.1                .
+    2    1  0.3      0.3                .
+    3    1  0.6      0.6                1
+    4    2  0.1      0.2              1.1
+    5    2  0.3      0.6              1.4
+    6    2  0.6      1.2                2
+

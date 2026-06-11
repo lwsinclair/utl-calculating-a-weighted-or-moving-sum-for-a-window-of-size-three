@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_weighted_moving_sum",
+  "source_file": "utl-calculating-a-weighted-or-moving-sum-for-a-window-of-size-three.sas",
+  "source_blob_sha": "830cd1a747dd3718406308bc05ce5225c05da5cc",
+  "source_commit": "ad56c718063488df1b689a3653945e65485374b4",
+  "tier": "real_data",
+  "notes": "Weighted moving sum for window=3; inline DATALINES data from script; %utl_submit_r64/R-JDBC call replaced with pure SAS lag() implementation; output matches expected values in README"
+}
